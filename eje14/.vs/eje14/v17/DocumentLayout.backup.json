@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\UPN\\Desktop\\sem8\\eje14\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE87522-96AD-44D4-B2B7-88F83BD5F4E9}|..\\kmj\\kmj.csproj|c:\\users\\upn\\desktop\\sem8\\kmj\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AD27BC1-507F-43DF-955A-058781A16AEB}|..\\eje16\\eje16.csproj|c:\\users\\upn\\desktop\\sem8\\eje16\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B272574E-68D6-4A25-9AC9-B5709C2082E8}|..\\17\\17.csproj|c:\\users\\upn\\desktop\\sem8\\17\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9041CBDA-B7AF-4D1E-AF9F-4A4560AD25C3}|..\\eje\\eje.pyproj|C:\\Users\\UPN\\Desktop\\sem8\\eje\\eje.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6C4491-ACCC-426E-8105-89D6000F10A4}|..\\ConsoleApp1\\ConsoleApp1.csproj|c:\\users\\upn\\desktop\\sem8\\consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8DDAE13-81E9-4F16-82F8-ECC95AD5E133}|eje14.csproj|c:\\users\\upn\\desktop\\sem8\\eje14\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8DDAE13-81E9-4F16-82F8-ECC95AD5E133}|eje14.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E53C8894-C734-4E9C-85BC-624617793E94}|..\\eje8\\eje8.pyproj|C:\\Users\\UPN\\Desktop\\sem8\\eje8\\eje8.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\sem8\\ConsoleApp1\\Program.cs",
+              "RelativeDocumentMoniker": "..\\ConsoleApp1\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\sem8\\ConsoleApp1\\Program.cs",
+              "RelativeToolTip": "..\\ConsoleApp1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T15:06:36.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "eje.py",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\sem8\\eje\\eje.py",
+              "RelativeDocumentMoniker": "..\\eje\\eje.py",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\sem8\\eje\\eje.py",
+              "RelativeToolTip": "..\\eje\\eje.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-10-09T14:59:29.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\sem8\\kmj\\Program.cs",
+              "RelativeDocumentMoniker": "..\\kmj\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\sem8\\kmj\\Program.cs",
+              "RelativeToolTip": "..\\kmj\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T14:36:59.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\sem8\\17\\Program.cs",
+              "RelativeDocumentMoniker": "..\\17\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\sem8\\17\\Program.cs",
+              "RelativeToolTip": "..\\17\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T13:52:20.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\sem8\\eje16\\Program.cs",
+              "RelativeDocumentMoniker": "..\\eje16\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\sem8\\eje16\\Program.cs",
+              "RelativeToolTip": "..\\eje16\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T13:00:32.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\sem8\\eje14\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\sem8\\eje14\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T12:42:43.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "eje8.py",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\sem8\\eje8\\eje8.py",
+              "RelativeDocumentMoniker": "..\\eje8\\eje8.py",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\sem8\\eje8\\eje8.py",
+              "RelativeToolTip": "..\\eje8\\eje8.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-10-09T13:36:11.725Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+C:\Users\UPN\Desktop\sem8\ejer1sem8\bin\Debug\ejer1sem8.exe.config
+C:\Users\UPN\Desktop\sem8\ejer1sem8\bin\Debug\ejer1sem8.exe
+C:\Users\UPN\Desktop\sem8\ejer1sem8\bin\Debug\ejer1sem8.pdb
+C:\Users\UPN\Desktop\sem8\ejer1sem8\obj\Debug\ejer1sem8.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\sem8\ejer1sem8\obj\Debug\ejer1sem8.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\sem8\ejer1sem8\obj\Debug\ejer1sem8.exe
+C:\Users\UPN\Desktop\sem8\ejer1sem8\obj\Debug\ejer1sem8.pdb
+C:\Users\UPN\Desktop\sem8\ejer1sem8\obj\Debug\ejer1sem8.exe.config
+C:\Users\UPN\Desktop\sem8\ejer1sem8\bin\Debug\Biblioteca.dll
+C:\Users\UPN\Desktop\sem8\ejer1sem8\bin\Debug\Biblioteca.pdb
+C:\Users\UPN\Desktop\sem8\ejer1sem8\obj\Debug\ejer1sem8.csproj.Up2Date
